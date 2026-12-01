@@ -257,6 +257,7 @@ The following is the list of the available analyzers you can run out-of-the-box.
 - `Validin`:[Validin](https://app.validin.com/) investigates historic and current data describing the structure and composition of the internet.
 - `TweetFeed`: [TweetFeed](https://tweetfeed.live/) collects Indicators of Compromise (IOCs) shared by the infosec community at Twitter.\r\nHere you will find malicious URLs, domains, IPs, and SHA256/MD5 hashes.
 - `HudsonRock`: [Hudson Rock](https://cavalier.hudsonrock.com/docs) provides its clients the ability to query a database of over 27,541,128 computers which were compromised through global info-stealer campaigns performed by threat actors.
+- `DarkRadar` (_Available from version > 6.8.0_): Check whether a domain appears in infostealer logs on [Dark Radar](https://darkradar.com/docs/free-api): number of compromised employees, users and third parties, last seen dates and top malware families. Free, no API key; an optional key returns a more detailed report.
 - `CyCat`: [CyCat](https://cycat.org/) or the CYbersecurity Resource CATalogue aims at mapping and documenting, in a single formalism and catalogue available cybersecurity tools, rules, playbooks, processes and controls.
 - `Vulners`: [Vulners](vulners.com) is the most complete and the only fully correlated security intelligence database, which goes through constant updates and links 200+ data sources in a unified machine-readable format. It contains 8 mln+ entries, including CVEs, advisories, exploits, and IoCs — everything you need to stay abreast on the latest security threats.
 - `UltraDNS_DNS`: Retrieve current domain resolution with [UltraDNS](https://vercara.com/ultra-dns-public).
@@ -294,6 +295,7 @@ Some analyzers require details other than just IP, URL, Domain, etc. We classifi
 - `WiGLE`: Maps and database of 802.11 wireless networks, with statistics, submitted by wardrivers, netstumblers, and net huggers.
 - `YARAify_Generics`: lookup a YARA rule (default), ClamAV rule, imphash, TLSH, telfhash or icon_dash in [YARAify](https://yaraify.abuse.ch/)
 - `HudsonRock`: [Hudson Rock](https://cavalier.hudsonrock.com/docs) provides its clients the ability to query a database of over 27,541,128 computers which were compromised through global info-stealer campaigns performed by threat actors.
+- `DarkRadar` (_Available from version > 6.8.0_): Check whether an email address or a username appears in infostealer logs on [Dark Radar](https://darkradar.com/docs/free-api): found or not, last seen month and malware family. Free, no API key; an optional key returns a more detailed report.
 - `NIST_CVE_DB`: [NIST_CVE_DB](https://nvd.nist.gov/developers/start-here) provides the details of supplied CVE Id.
 - `Phunter`: [Phunter Analyzer](https://github.com/N0rz3/Phunter) is an OSINT tool for finding information about a phone number.
 - `Presend_AddressRisk`: check an EVM address (`0x` plus 40 hex characters) against the [OFAC SDN list](https://presend.pages.dev/api) via the Presend address-risk API. No API key.
