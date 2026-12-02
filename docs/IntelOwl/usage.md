@@ -139,7 +139,6 @@ The following is the list of the available analyzers you can run out-of-the-box.
 - `SublimeSecurity`: Analyze an Email with [Sublime Security](https://docs.sublimesecurity.com/docs) live flow
 - `Triage_Scan`: leverage [Triage](https://tria.ge) sandbox environment to scan various files
 - `UnpacMe`: [UnpacMe](https://www.unpac.me/) is an automated malware unpacking service
-- `Virushee_Scan`: Check file hash on [Virushee API](https://api.virushee.com/). With TLP `CLEAR`, in case the hash is not found, you would send the file to the service.
 - `VirusTotal_v3_File`: check the file hash on VirusTotal. With TLP `CLEAR`, in case the hash is not found, you would send the file to the service.
 - `YARAify_File_Scan`: scan a file against public and non-public YARA and ClamAV signatures in [YARAify](https://yaraify.abuse.ch/) public service
 - `YARAify_File_Search`: scan an hash against [YARAify](https://yaraify.abuse.ch/) database
@@ -245,7 +244,6 @@ The following is the list of the available analyzers you can run out-of-the-box.
 - `URLhaus`: Query a domain or URL against [URLhaus](https://urlhaus.abuse.ch/) API.
 - `UrlScan_Search`: Search an IP/domain/url/hash against [URLScan](https://urlscan.io) API
 - `UrlScan_Submit_Result`: Submit & retrieve result of an URL against [URLScan](https://urlscan.io) API
-- `Virushee_CheckHash`: Search for a previous analysis of a file by its hash (SHA256/SHA1/MD5) on [Virushee API](https://api.virushee.com/).
 - `VirusTotal_v3_Get_Observable`: search an observable in the VirusTotal DB
 - `VPNDetection` (_Available from version > 6.8.0_): Check whether an IP address is a commercial VPN, a Tor node or a privacy relay such as iCloud Private Relay, with its country and ASN, on [VPNDetection](https://vpndetection.io/). Free, no API key ([terms](https://vpndetection.io/terms#no-key), [privacy](https://vpndetection.io/privacy)); a key on a paid plan adds residential, datacenter, mobile and public proxy flags and the VPN's provider.
 - `Whoisxmlapi`: Fetch WHOIS record data, of a domain name, an IP address, or an email address.
