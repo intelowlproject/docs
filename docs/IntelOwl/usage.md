@@ -216,6 +216,7 @@ The following is the list of the available analyzers you can run out-of-the-box.
 - `NetAPI` (_Available from version > 6.8.0_): Check a domain, IP address or URL host against the [NetAPI](https://netapi.com/) compromised feed: whether it is listed now or was listed before, with the first and last seen dates and the reason. IPs come from NetAPI's own honeypot network, domains from merged public blocklists. Free, no API key.
 - `Netlas`: search an IP against [Netlas](https://netlas.io/api)
 - `NERD_analyzer`: search an IP against NERD reputation database [NERD](https://nerd.cesnet.cz/)
+- `OffSeqMirageFeed` (_Available from version > 6.8.0_): Check an IP address against the [OffSeq Mirage Feed](https://feeds.offseq.com), a daily list of addresses that attacked OffSeq's honeypot sensors in the last 7 days, with their ASN, first and last sighting, targeted services, behaviour tags, CVEs, ATT&CK techniques and confidence, and whether the address is a known research scanner. The feed is downloaded once a day and looked up locally, so the observable is not sent anywhere. Free, no API key. Data: Mirage Feed by OffSeq Mirage (https://github.com/offseq/mirage-feed), CC BY 4.0.
 - `ONYPHE`: search an observable in [ONYPHE](https://www.onyphe.io/)
 - `OpenCTI`: scan an observable on an [OpenCTI](https://github.com/OpenCTI-Platform/opencti) instance
 - `OTXQuery`: scan an observable on [Alienvault OTX](https://otx.alienvault.com/)
