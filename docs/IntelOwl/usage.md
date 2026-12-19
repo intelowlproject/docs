@@ -70,6 +70,7 @@ The following is the list of the available analyzers you can run out-of-the-box.
 - `File_Info`: static generic File analysis (hashes, magic and [exiftool](https://exiftool.org/))
 - `Floss`: [Mandiant Floss](https://github.com/mandiant/flare-floss) Obfuscated String Solver in files
 - `Hfinger`: create fingerprints of malware HTTPS requests using [Hfinger](https://github.com/CERT-Polska/hfinger)
+- `MaldocTrace` (_Available from version > 6.8.0_): emulate the macros and scripts of a document (VBA, Excel 4.0, VBScript, JScript) with [MaldocTrace](https://github.com/debugactiveprocess/MaldocTrace) and report the command it would run, the decoded payloads, static findings, indicators and a verdict. It also reads RTF, OneNote, PDF, shortcuts, emails and archives. The analysis is local: the sample is not executed and no network request is made.
 - `PE_Info`: static PE analysis with [pefile](https://github.com/mlodic/pefile)
 - `PEframe_Scan`: Perform static analysis on Portable Executable malware and malicious MS Office documents with [PeFrame](https://github.com/guelfoweb/peframe)
 - `Permhash`: create hash of manifest permssions found in APK, Android manifest, Chrome extensions or Chrome extension manifest using [Permhash](https://github.com/google/permhash)
