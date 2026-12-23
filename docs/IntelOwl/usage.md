@@ -172,6 +172,7 @@ The following is the list of the available analyzers you can run out-of-the-box.
 - `CloudFlare_Malicious_Detector`: Leverages CloudFlare DoH to check if a domain is related to malware
 - `Crowdsec`: check if an IP was reported on [Crowdsec](https://www.crowdsec.net/) Smoke Dataset
 - `Cymru_Hash_Registry_Get_Observable`: Check if a particular hash is available in the malware hash registry of [Team Cymru](https://team-cymru.com/community-services/mhr/)
+- `DarkEye` (_Available from version > 6.8.0_): Check a domain for ransomware, breach and stealer exposure in [DarkEye](https://darkeye.io/). The report combines listing metadata from [HaveIBeenRansom](https://haveibeenransom.com/howapi) and [Breach House](https://breach.house/docs), with the product and category of each record. Requires an API key for at least one of the two products. A record is an investigation lead, not a verdict on the domain.
 - `DNSDB`: scan an observable against the [Passive DNS Farsight Database](https://www.farsightsecurity.com/solutions/dnsdb/) (support both v1 and v2 versions)
 - `DNS4EU`: Retrieve current domain resolution with [DNS4EU](https://www.joindns4.eu/) DoH (DNS over HTTPS)
 - `DNS4EU_Malicious_Detector`: Check if a domain or an url is marked as malicious in [DNS4EU](https://www.joindns4.eu/) database.

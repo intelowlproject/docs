@@ -258,6 +258,13 @@ Some analyzers could require a special configuration:
   - `fetch_scan_details` (default `true`): also fetch the risk verdict, indicators and AI classification for the newest scan of the observable itself, not of a page that only redirected to it. An IP gets none, because a scan on an address may be of a neighbour on shared hosting. Three extra requests per run (`/scan/{id}/summary`, `/ioc`, `/ai`); set it to `false` for a lighter lookup.
   - `api_key_name` (optional): the API is anonymous, a key only raises the rate limit.
 
+- `DarkEye`:
+  - `haveibeenransom_api_key` and `breachhouse_api_key`: each is optional, but at least one must be set. Only the products with a key are queried. If one of them fails, the report keeps the other's records and lists the failure in `errors`.
+  - `max_pages` (default `5`): maximum number of HaveIBeenRansom result pages to request per domain.
+  - `max_records` (default `100`): maximum number of records kept per product.
+  - `limit` (default `25`, up to `200`): maximum number of Breach House results per section (ransomware, breaches, leads, stealers).
+  - `truncated` is `true` in the report when one of these limits, or the API itself, cut the list short.
+
 - `GoogleWebRisk`: this analyzer needs a service account key with the Google Cloud credentials to work properly.
   You should follow the [official guide](https://cloud.google.com/web-risk/docs/quickstart) for creating the key.
   Then you can populate the secret `service_account_json` for that analyzer with the JSON of the service account file.
